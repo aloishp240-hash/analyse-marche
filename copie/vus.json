@@ -1,39 +1,9 @@
 {
- "dernier_passage": "2026-11-26",
+ "dernier_passage": "2026-11-27",
  "vus": {
   "13f:0000919574-26-007862": "2026-11-16"
  },
  "achats_dirigeants": [
-  {
-   "ticker": "TTMI",
-   "date": "2026-10-28",
-   "personne_id": "dirigeant:1561100"
-  },
-  {
-   "ticker": "TTMI",
-   "date": "2026-10-28",
-   "personne_id": "dirigeant:1705520"
-  },
-  {
-   "ticker": "DINO",
-   "date": "2026-10-29",
-   "personne_id": "dirigeant:1207002"
-  },
-  {
-   "ticker": "PNFP",
-   "date": "2026-10-28",
-   "personne_id": "dirigeant:1219004"
-  },
-  {
-   "ticker": "XYL",
-   "date": "2026-10-29",
-   "personne_id": "dirigeant:1190801"
-  },
-  {
-   "ticker": "TFC",
-   "date": "2026-10-28",
-   "personne_id": "dirigeant:1534574"
-  },
   {
    "ticker": "ENPH",
    "date": "2026-11-02",
@@ -45,39 +15,9 @@
    "personne_id": "dirigeant:1548409"
   },
   {
-   "ticker": "LSTR",
-   "date": "2026-10-30",
-   "personne_id": "dirigeant:1653042"
-  },
-  {
-   "ticker": "SITE",
-   "date": "2026-10-30",
-   "personne_id": "dirigeant:1672083"
-  },
-  {
-   "ticker": "BA",
-   "date": "2026-10-30",
-   "personne_id": "dirigeant:1434806"
-  },
-  {
-   "ticker": "BA",
-   "date": "2026-10-30",
-   "personne_id": "dirigeant:2041310"
-  },
-  {
    "ticker": "CAT",
    "date": "2026-11-02",
    "personne_id": "dirigeant:1523568"
-  },
-  {
-   "ticker": "LKQ",
-   "date": "2026-10-30",
-   "personne_id": "dirigeant:1182292"
-  },
-  {
-   "ticker": "LRN",
-   "date": "2026-10-30",
-   "personne_id": "dirigeant:1684185"
   },
   {
    "ticker": "LRN",
@@ -93,11 +33,6 @@
    "ticker": "LKQ",
    "date": "2026-11-02",
    "personne_id": "dirigeant:2057533"
-  },
-  {
-   "ticker": "MGM",
-   "date": "2026-10-30",
-   "personne_id": "dirigeant:1307631"
   },
   {
    "ticker": "MGM",
@@ -1053,6 +988,36 @@
    "ticker": "WMB",
    "date": "2026-11-24",
    "personne_id": "dirigeant:1405444"
+  },
+  {
+   "ticker": "BETA",
+   "date": "2026-11-24",
+   "personne_id": "dirigeant:2090370"
+  },
+  {
+   "ticker": "BETA",
+   "date": "2026-11-25",
+   "personne_id": "dirigeant:2090370"
+  },
+  {
+   "ticker": "BETA",
+   "date": "2026-11-27",
+   "personne_id": "dirigeant:2090370"
+  },
+  {
+   "ticker": "LAB",
+   "date": "2026-11-24",
+   "personne_id": "dirigeant:1534265"
+  },
+  {
+   "ticker": "SKYD",
+   "date": "2026-11-24",
+   "personne_id": "dirigeant:1447258"
+  },
+  {
+   "ticker": "IESC",
+   "date": "2026-11-24",
+   "personne_id": "dirigeant:1408176"
   }
  ],
  "indisponibles": {

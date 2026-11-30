@@ -109,13 +109,14 @@
    "personne_id": "dirigeant:1211060",
    "source_id": "form4:0001211060-26-000012:2",
    "id_ordre": "ee7c1315-de36-4647-bb10-6b0756faeec0",
-   "id_stop": "1a220d28-63c6-4096-8726-72900d139b6a",
+   "id_stop": "87fe5928-23fd-457e-9b69-bcf3340b54ed",
    "date_entree": "2026-11-25",
    "date_operation": "2026-11-20",
-   "stop": 131.512,
+   "stop": 155.4936,
    "quantite": 1,
    "sortie_prevue": "2027-05-25",
-   "stop_recale": true
+   "stop_recale": true,
+   "be_fait": true
   },
   {
    "ticker": "COHR",
