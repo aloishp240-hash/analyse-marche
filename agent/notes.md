@@ -5,3 +5,6 @@
 
 ## 2026-11-17
 2026-11-17 : Moderna (MRNA) rejeté — +730 % en un an, -17,5 % en 5 jours, MACD baissier, objectif moyen des analystes 165 $ (-20 % sous le cours), JPMorgan juge le titre surévalué, marge nette -110 %, volatilité ~9 %/jour. À revoir si le cours se stabilise au-dessus de la MM50 (~204 $) avec MACD redressé.
+
+## 2026-11-30
+2026-11-30 : Keurig Dr Pepper (KDP) et Autodesk (ADSK) rejetés — tous deux -4 % en une séance alors que QQQ +1,1 %, cause non établie (KDP : digestion du plan de scission, dette nette/EBITDA 5,8 ; ADSK : ventes sur les logiciels/craintes IA, objectif Argus abaissé), MACD baissier, bas des bandes de Bollinger. À revoir si le cours se stabilise 2-3 séances sans nouvelle négative.

@@ -44,9 +44,49 @@
       "cout_eur": 600.0
     }
   ],
-  "decision": null,
-  "derniere_decision": "2026-10",
-  "dernier_releve": "2026-11-27",
+  "decision": {
+    "date": "2026-11-30",
+    "mois": "2026-11",
+    "porteur": false,
+    "classement": [
+      {
+        "ticker": "MRNA",
+        "nom": "Moderna",
+        "perf": 790.7
+      },
+      {
+        "ticker": "MU",
+        "nom": "Micron Technology",
+        "perf": 306.2
+      },
+      {
+        "ticker": "LITE",
+        "nom": "Lumentum",
+        "perf": 198.3
+      },
+      {
+        "ticker": "AMD",
+        "nom": "Advanced Micro Devices",
+        "perf": 164.4
+      },
+      {
+        "ticker": "STX",
+        "nom": "Seagate Technology",
+        "perf": 158.8
+      }
+    ],
+    "ventes": [
+      "SNDK",
+      "MRNA",
+      "LITE",
+      "MU",
+      "STX"
+    ],
+    "achats": [],
+    "conserves": []
+  },
+  "derniere_decision": "2026-11",
+  "dernier_releve": "2026-11-30",
   "qqq_depart": 684.260009765625,
   "operations": [
     {
@@ -165,6 +205,11 @@
       "date": "2026-11-27",
       "valeur_eur": 2111.52,
       "qqq_pct": -4.86
+    },
+    {
+      "date": "2026-11-30",
+      "valeur_eur": 2281.18,
+      "qqq_pct": -3.82
     }
   ]
 }
