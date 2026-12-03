@@ -1,90 +1,9 @@
 {
   "capital_initial": 3000,
   "debut": "2026-11-03",
-  "liquidites_eur": 0.0,
-  "lignes": [
-    {
-      "ticker": "SNDK",
-      "nom": "Sandisk",
-      "quantite": 0.6054,
-      "prix_entree": 1106.46,
-      "date_entree": "2026-11-03",
-      "cout_eur": 600.0
-    },
-    {
-      "ticker": "MRNA",
-      "nom": "Moderna",
-      "quantite": 3.0173,
-      "prix_entree": 222.01,
-      "date_entree": "2026-11-03",
-      "cout_eur": 600.0
-    },
-    {
-      "ticker": "LITE",
-      "nom": "Lumentum",
-      "quantite": 0.9836,
-      "prix_entree": 681.01,
-      "date_entree": "2026-11-03",
-      "cout_eur": 600.0
-    },
-    {
-      "ticker": "MU",
-      "nom": "Micron Technology",
-      "quantite": 0.779,
-      "prix_entree": 859.81,
-      "date_entree": "2026-11-03",
-      "cout_eur": 600.0
-    },
-    {
-      "ticker": "STX",
-      "nom": "Seagate Technology",
-      "quantite": 1.0938,
-      "prix_entree": 612.38,
-      "date_entree": "2026-11-03",
-      "cout_eur": 600.0
-    }
-  ],
-  "decision": {
-    "date": "2026-11-30",
-    "mois": "2026-11",
-    "porteur": false,
-    "classement": [
-      {
-        "ticker": "MRNA",
-        "nom": "Moderna",
-        "perf": 790.7
-      },
-      {
-        "ticker": "MU",
-        "nom": "Micron Technology",
-        "perf": 306.2
-      },
-      {
-        "ticker": "LITE",
-        "nom": "Lumentum",
-        "perf": 198.3
-      },
-      {
-        "ticker": "AMD",
-        "nom": "Advanced Micro Devices",
-        "perf": 164.4
-      },
-      {
-        "ticker": "STX",
-        "nom": "Seagate Technology",
-        "perf": 158.8
-      }
-    ],
-    "ventes": [
-      "SNDK",
-      "MRNA",
-      "LITE",
-      "MU",
-      "STX"
-    ],
-    "achats": [],
-    "conserves": []
-  },
+  "liquidites_eur": 2390.74,
+  "lignes": [],
+  "decision": null,
   "derniere_decision": "2026-11",
   "dernier_releve": "2026-11-30",
   "qqq_depart": 684.260009765625,
@@ -138,6 +57,66 @@
       "prix": 612.38,
       "montant_eur": 600.0,
       "frais_eur": 1.6
+    },
+    {
+      "date": "2026-12-03",
+      "type": "vente",
+      "ticker": "SNDK",
+      "nom": "Sandisk",
+      "quantite": 0.6054,
+      "prix": 93.76,
+      "prix_entree": 1106.46,
+      "montant_eur": 52.46,
+      "frais_eur": 1.05,
+      "resultat_eur": -548.59
+    },
+    {
+      "date": "2026-12-03",
+      "type": "vente",
+      "ticker": "MRNA",
+      "nom": "Moderna",
+      "quantite": 3.0173,
+      "prix": 247.34,
+      "prix_entree": 222.01,
+      "montant_eur": 689.73,
+      "frais_eur": 1.69,
+      "resultat_eur": 88.04
+    },
+    {
+      "date": "2026-12-03",
+      "type": "vente",
+      "ticker": "LITE",
+      "nom": "Lumentum",
+      "quantite": 0.9836,
+      "prix": 597.29,
+      "prix_entree": 681.01,
+      "montant_eur": 542.97,
+      "frais_eur": 1.54,
+      "resultat_eur": -58.58
+    },
+    {
+      "date": "2026-12-03",
+      "type": "vente",
+      "ticker": "MU",
+      "nom": "Micron Technology",
+      "quantite": 0.779,
+      "prix": 738.29,
+      "prix_entree": 859.81,
+      "montant_eur": 531.53,
+      "frais_eur": 1.53,
+      "resultat_eur": -70.0
+    },
+    {
+      "date": "2026-12-03",
+      "type": "vente",
+      "ticker": "STX",
+      "nom": "Seagate Technology",
+      "quantite": 1.0938,
+      "prix": 575.18,
+      "prix_entree": 612.38,
+      "montant_eur": 581.44,
+      "frais_eur": 1.58,
+      "resultat_eur": -20.14
     }
   ],
   "historique": [
