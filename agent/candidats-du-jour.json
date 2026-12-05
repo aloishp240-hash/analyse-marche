@@ -1,41 +1,8 @@
 {
-  "jour": "2026-11-30",
-  "donnees_au": "2026-11-30",
+  "jour": "2026-12-04",
+  "donnees_au": "2026-12-04",
   "entrees_bloquees": [],
   "candidats_non_proposes": [],
-  "titres_ecartes": {
-    "SNDK": "cours du jour incomplet"
-  },
-  "candidats": [
-    {
-      "ticker": "KDP",
-      "configuration": "A",
-      "cloture": 34.11,
-      "atr": 1.14,
-      "rsi": 43.9,
-      "mm50": 34.01,
-      "force_relative": 15.24,
-      "entree": 33.83,
-      "stop": 32.12,
-      "objectif": 37.24,
-      "industrie": "Beverages - Non-Alcoholic",
-      "nom": "Keurig Dr Pepper",
-      "date_resultats": "2027-02-23"
-    },
-    {
-      "ticker": "ADSK",
-      "configuration": "A",
-      "cloture": 241.56,
-      "atr": 10.1,
-      "rsi": 43.6,
-      "mm50": 241.02,
-      "force_relative": 1.61,
-      "entree": 239.03,
-      "stop": 223.88,
-      "objectif": 269.34,
-      "industrie": "Software - Application",
-      "nom": "Autodesk",
-      "date_resultats": "2027-02-25"
-    }
-  ]
+  "titres_ecartes": {},
+  "candidats": []
 }
