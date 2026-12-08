@@ -1,8 +1,10 @@
 {
-  "jour": "2026-12-04",
-  "donnees_au": "2026-12-04",
+  "jour": "2026-12-07",
+  "donnees_au": "2026-12-07",
   "entrees_bloquees": [],
   "candidats_non_proposes": [],
-  "titres_ecartes": {},
+  "titres_ecartes": {
+    "MRNA": "cours du jour incomplet"
+  },
   "candidats": []
 }

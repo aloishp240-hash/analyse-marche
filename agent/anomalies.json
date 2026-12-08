@@ -2,11 +2,6 @@
  {
   "quand": "2026-11-18T21:18-05:00",
   "source": "agent.py",
-  "texte": "AMAT écarté : cours du jour incomplet"
- },
- {
-  "quand": "2026-11-18T21:18-05:00",
-  "source": "agent.py",
   "texte": "AMD écarté : cours du jour incomplet"
  },
  {
@@ -1498,5 +1493,10 @@
   "quand": "2026-11-30T22:21-05:00",
   "source": "agent.py",
   "texte": "SNDK écarté : cours du jour incomplet"
+ },
+ {
+  "quand": "2026-12-07T21:41-05:00",
+  "source": "agent.py",
+  "texte": "MRNA écarté : cours du jour incomplet"
  }
 ]
