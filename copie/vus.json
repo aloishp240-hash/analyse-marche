@@ -3588,54 +3588,9 @@
  },
  "achats_dirigeants": [
   {
-   "ticker": "DKNG",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:2019299"
-  },
-  {
-   "ticker": "ROK",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1515154"
-  },
-  {
-   "ticker": "BSM",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1319960"
-  },
-  {
-   "ticker": "CNXN",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:2160413"
-  },
-  {
-   "ticker": "NVT",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1436496"
-  },
-  {
-   "ticker": "ALNY",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1438226"
-  },
-  {
    "ticker": "ALNY",
    "date": "2026-11-10",
    "personne_id": "dirigeant:1661908"
-  },
-  {
-   "ticker": "DOX",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1847851"
-  },
-  {
-   "ticker": "DOX",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1333214"
-  },
-  {
-   "ticker": "COHR",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1644651"
   },
   {
    "ticker": "TEAM",
@@ -3688,11 +3643,6 @@
    "personne_id": "dirigeant:1232293"
   },
   {
-   "ticker": "STVN",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1260426"
-  },
-  {
    "ticker": "FLG",
    "date": "2026-11-10",
    "personne_id": "dirigeant:1323101"
@@ -3719,18 +3669,8 @@
   },
   {
    "ticker": "PAM",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:2028916"
-  },
-  {
-   "ticker": "PAM",
    "date": "2026-11-11",
    "personne_id": "dirigeant:2028916"
-  },
-  {
-   "ticker": "ASR",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:2122908"
   },
   {
    "ticker": "AKAM",
@@ -3801,11 +3741,6 @@
    "ticker": "AMG",
    "date": "2026-11-12",
    "personne_id": "dirigeant:2125273"
-  },
-  {
-   "ticker": "DOX",
-   "date": "2026-11-09",
-   "personne_id": "dirigeant:1968983"
   },
   {
    "ticker": "DOX",

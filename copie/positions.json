@@ -53,19 +53,6 @@
    "stop_recale": true
   },
   {
-   "ticker": "HBAN",
-   "personne_id": "dirigeant:1213483",
-   "source_id": "form4:0001225208-26-008542:2",
-   "id_ordre": "27df43ea-6735-44fd-9086-7af97efdca74",
-   "id_stop": "281347b9-f305-4d12-ad7e-f2872b9157d0",
-   "date_entree": "2026-10-29",
-   "date_operation": "2026-10-26",
-   "stop": 13.63265785,
-   "quantite": 19,
-   "sortie_prevue": "2027-04-29",
-   "stop_recale": true
-  },
-  {
    "ticker": "FLG",
    "personne_id": "dirigeant:1649471",
    "source_id": "form4:0001649471-26-000006:1",
@@ -221,6 +208,17 @@
    "prix_entree": 13.06,
    "prix_sortie": 10.753,
    "quantite": 20
+  },
+  {
+   "ticker": "HBAN",
+   "personne_id": "dirigeant:1213483",
+   "source_id": "form4:0001225208-26-008542:2",
+   "date_entree": "2026-10-29",
+   "date_sortie": "2026-12-10",
+   "raison": "stop",
+   "prix_entree": 16.038421,
+   "prix_sortie": 13.63,
+   "quantite": 19
   }
  ]
 }
