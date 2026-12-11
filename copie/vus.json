@@ -3588,34 +3588,14 @@
  },
  "achats_dirigeants": [
   {
-   "ticker": "ALNY",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1661908"
-  },
-  {
    "ticker": "TEAM",
    "date": "2026-11-11",
    "personne_id": "dirigeant:1666120"
   },
   {
-   "ticker": "BFH",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1614143"
-  },
-  {
    "ticker": "BOOT",
    "date": "2026-11-12",
    "personne_id": "dirigeant:1562356"
-  },
-  {
-   "ticker": "BKD",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1202992"
-  },
-  {
-   "ticker": "COHR",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1741413"
   },
   {
    "ticker": "CSQR",
@@ -3641,26 +3621,6 @@
    "ticker": "EQPT",
    "date": "2026-11-11",
    "personne_id": "dirigeant:1232293"
-  },
-  {
-   "ticker": "FLG",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1323101"
-  },
-  {
-   "ticker": "MTDR",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1540655"
-  },
-  {
-   "ticker": "MP",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1031609"
-  },
-  {
-   "ticker": "MP",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1832050"
   },
   {
    "ticker": "MP",
@@ -3716,11 +3676,6 @@
    "ticker": "FCPT",
    "date": "2026-11-13",
    "personne_id": "dirigeant:1548409"
-  },
-  {
-   "ticker": "IONS",
-   "date": "2026-11-10",
-   "personne_id": "dirigeant:1352908"
   },
   {
    "ticker": "STWD",
@@ -4483,7 +4438,5 @@
    "personne_id": "dirigeant:1190297"
   }
  ],
- "indisponibles": {
-  "CRAFX": "2026-10-26"
- }
+ "indisponibles": {}
 }
