@@ -3588,126 +3588,6 @@
  },
  "achats_dirigeants": [
   {
-   "ticker": "TEAM",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "BOOT",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1562356"
-  },
-  {
-   "ticker": "CSQR",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1810763"
-  },
-  {
-   "ticker": "CSQR",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1442369"
-  },
-  {
-   "ticker": "ECL",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1498535"
-  },
-  {
-   "ticker": "EQPT",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:2091677"
-  },
-  {
-   "ticker": "EQPT",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1232293"
-  },
-  {
-   "ticker": "MP",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1832050"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:2028916"
-  },
-  {
-   "ticker": "AKAM",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1106232"
-  },
-  {
-   "ticker": "IOND",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:2144899"
-  },
-  {
-   "ticker": "IOND",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:2144899"
-  },
-  {
-   "ticker": "TEAM",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "WY",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1197193"
-  },
-  {
-   "ticker": "CAT",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1498535"
-  },
-  {
-   "ticker": "CTRI",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1473188"
-  },
-  {
-   "ticker": "KGS",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1969820"
-  },
-  {
-   "ticker": "FCPT",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1548409"
-  },
-  {
-   "ticker": "STWD",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1662895"
-  },
-  {
-   "ticker": "STWD",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1034657"
-  },
-  {
-   "ticker": "STWD",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1034657"
-  },
-  {
-   "ticker": "AMG",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:2125273"
-  },
-  {
-   "ticker": "DOX",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1189561"
-  },
-  {
-   "ticker": "DOX",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1969089"
-  },
-  {
    "ticker": "HL",
    "date": "2026-11-16",
    "personne_id": "dirigeant:1866675"
@@ -3718,54 +3598,14 @@
    "personne_id": "dirigeant:1865691"
   },
   {
-   "ticker": "TEAM",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "BRK.B",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1713777"
-  },
-  {
    "ticker": "FPS",
    "date": "2026-11-16",
    "personne_id": "dirigeant:2108514"
   },
   {
-   "ticker": "CNH",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1709160"
-  },
-  {
-   "ticker": "CACC",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1621706"
-  },
-  {
-   "ticker": "SKYD",
-   "date": "2026-11-11",
-   "personne_id": "dirigeant:1447258"
-  },
-  {
-   "ticker": "SKYD",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1447258"
-  },
-  {
    "ticker": "MP",
    "date": "2026-11-16",
    "personne_id": "dirigeant:1831686"
-  },
-  {
-   "ticker": "CTVA",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1266395"
-  },
-  {
-   "ticker": "YUMC",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1614732"
   },
   {
    "ticker": "FPS",
@@ -3776,36 +3616,6 @@
    "ticker": "FPS",
    "date": "2026-11-16",
    "personne_id": "dirigeant:1868343"
-  },
-  {
-   "ticker": "HUBS",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1603527"
-  },
-  {
-   "ticker": "KTOS",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1803860"
-  },
-  {
-   "ticker": "SONO",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:1806159"
-  },
-  {
-   "ticker": "SONO",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:1806159"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:2028916"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:2028916"
   },
   {
    "ticker": "TEAM",
@@ -3821,16 +3631,6 @@
    "ticker": "ETN",
    "date": "2026-11-16",
    "personne_id": "dirigeant:1772226"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-13",
-   "personne_id": "dirigeant:2028917"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-12",
-   "personne_id": "dirigeant:2022936"
   },
   {
    "ticker": "TEAM",
