@@ -111,13 +111,13 @@
    "personne_id": "dirigeant:1666120",
    "source_id": "form4:0001666120-26-000049:6",
    "id_ordre": "edbe951d-7157-4adb-839c-e6eb854c239b",
-   "id_stop": "b40626c4-8563-41d3-9753-ab70232e6528",
+   "id_stop": "55cb6912-66ae-4eac-b1bf-86f34380a0de",
    "date_entree": "2026-12-16",
    "date_operation": "2026-12-04",
-   "stop": 103.57249870300292,
+   "stop": 103.768,
    "quantite": 2,
    "sortie_prevue": "2027-06-16",
-   "stop_recale": false
+   "stop_recale": true
   }
  ],
  "historique": [
