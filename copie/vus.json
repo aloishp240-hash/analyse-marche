@@ -1,38 +1,13 @@
 {
- "dernier_passage": "2026-12-16",
+ "dernier_passage": "2026-12-17",
  "vus": {
   "13f:0000919574-26-007862": "2026-11-16"
  },
  "achats_dirigeants": [
   {
-   "ticker": "DKNG",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1810190"
-  },
-  {
-   "ticker": "TEAM",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "USAR",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1458423"
-  },
-  {
    "ticker": "USAR",
    "date": "2026-11-18",
    "personne_id": "dirigeant:1458423"
-  },
-  {
-   "ticker": "BA",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1517450"
-  },
-  {
-   "ticker": "TSM",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1190699"
   },
   {
    "ticker": "NTB",
@@ -50,34 +25,9 @@
    "personne_id": "dirigeant:2007101"
   },
   {
-   "ticker": "EQPT",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:2091309"
-  },
-  {
-   "ticker": "KGS",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1189049"
-  },
-  {
    "ticker": "LKQ",
    "date": "2026-11-18",
    "personne_id": "dirigeant:1796256"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:2028917"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:2028916"
-  },
-  {
-   "ticker": "PAM",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:2022936"
   },
   {
    "ticker": "TEAM",
@@ -93,16 +43,6 @@
    "ticker": "BSM",
    "date": "2026-11-18",
    "personne_id": "dirigeant:1319960"
-  },
-  {
-   "ticker": "SKYD",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1447258"
-  },
-  {
-   "ticker": "MTDR",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1540655"
   },
   {
    "ticker": "PLD",
@@ -158,11 +98,6 @@
    "ticker": "GLXY",
    "date": "2026-11-20",
    "personne_id": "dirigeant:1380615"
-  },
-  {
-   "ticker": "LEGN",
-   "date": "2026-11-17",
-   "personne_id": "dirigeant:1964342"
   },
   {
    "ticker": "TSM",
@@ -958,6 +893,31 @@
    "ticker": "SSB",
    "date": "2026-12-15",
    "personne_id": "dirigeant:1056313"
+  },
+  {
+   "ticker": "LIF",
+   "date": "2026-12-16",
+   "personne_id": "dirigeant:1942029"
+  },
+  {
+   "ticker": "TEAM",
+   "date": "2026-12-16",
+   "personne_id": "dirigeant:1666120"
+  },
+  {
+   "ticker": "LYCA",
+   "date": "2026-12-15",
+   "personne_id": "dirigeant:1872564"
+  },
+  {
+   "ticker": "NMM",
+   "date": "2026-12-15",
+   "personne_id": "dirigeant:1310495"
+  },
+  {
+   "ticker": "TFSL",
+   "date": "2026-12-15",
+   "personne_id": "dirigeant:1936663"
   }
  ],
  "indisponibles": {}
