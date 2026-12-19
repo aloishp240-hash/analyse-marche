@@ -1,7 +1,41 @@
 {
   "capital_initial": 3000,
-  "debut": null,
-  "ordres": [],
+  "debut": "2026-12-18",
+  "ordres": [
+    {
+      "id": "2026-12-18-ROP-4aa46e",
+      "ticker": "ROP",
+      "configuration": "A",
+      "cloture": 455.39,
+      "atr": 12.2,
+      "rsi": 44.1,
+      "mm50": 453.03,
+      "force_relative": 33.2,
+      "entree": 452.34,
+      "stop": 434.04,
+      "objectif": 488.94,
+      "industrie": "Software - Application",
+      "nom": "Roper Technologies",
+      "date_resultats": "2027-01-26",
+      "quantite": 1.54,
+      "date_signal": "2026-12-18",
+      "justification": "Technique : Roper Technologies a bien monté ces 3 derniers mois, puis a reculé d'environ 10 % depuis son plus haut de l'année. Le cours est revenu sur sa moyenne des 50 dernières séances (environ 453 $), un niveau où il rebondit souvent. Son RSI est à 44 : le titre a un peu baissé sans s'effondrer. Sur 3 mois, il a fait 33 points de mieux que le Nasdaq (QQQ) : les acheteurs restent présents. Actualités : je n'ai trouvé aucune mauvaise nouvelle sur la société (pas de baisse de prévisions, pas d'enquête) ; les articles récents parlent plutôt de la bonne marche de ses logiciels. Le recul semble technique, après la forte hausse. Contexte : le titre n'est pas cher (PER 18, soit 18 fois les bénéfices annuels), l'entreprise est très rentable (30 % de marge nette) et les analystes sont plutôt acheteurs. Les prochains résultats sortent le 26 janvier 2027, dans plus de 5 semaines. Risque : l'indicateur MACD est encore baissier et les logiciels subissent parfois des ventes liées aux craintes sur l'IA ; si le cours casse sa moyenne et recule, le stop vend automatiquement et la perte reste limitée.",
+      "traite_jusqu_au": "2026-12-18",
+      "seances": 0,
+      "etat": "en_attente",
+      "historique": [
+        {
+          "jour": "2026-12-18",
+          "evenement": "candidat"
+        },
+        {
+          "jour": "2026-12-18",
+          "evenement": "en_attente",
+          "quantite": 1.54
+        }
+      ]
+    }
+  ],
   "positions": [],
   "fermees": [],
   "ordres_clos": [],

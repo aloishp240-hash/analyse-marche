@@ -8,3 +8,6 @@
 
 ## 2026-11-30
 2026-11-30 : Keurig Dr Pepper (KDP) et Autodesk (ADSK) rejetés — tous deux -4 % en une séance alors que QQQ +1,1 %, cause non établie (KDP : digestion du plan de scission, dette nette/EBITDA 5,8 ; ADSK : ventes sur les logiciels/craintes IA, objectif Argus abaissé), MACD baissier, bas des bandes de Bollinger. À revoir si le cours se stabilise 2-3 séances sans nouvelle négative.
+
+## 2026-12-18
+2026-12-18 : Roper Technologies (ROP) validé — repli sur MM50 (~453 $), force relative +33 pts/3 mois, aucune mauvaise nouvelle, PER 18, résultats le 2027-01-26. Point faible : MACD baissier, objectif analystes seulement +3,7 %. À surveiller.

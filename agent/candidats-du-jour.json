@@ -1,8 +1,24 @@
 {
-  "jour": "2026-12-17",
-  "donnees_au": "2026-12-17",
+  "jour": "2026-12-18",
+  "donnees_au": "2026-12-18",
   "entrees_bloquees": [],
   "candidats_non_proposes": [],
   "titres_ecartes": {},
-  "candidats": []
+  "candidats": [
+    {
+      "ticker": "ROP",
+      "configuration": "A",
+      "cloture": 455.39,
+      "atr": 12.2,
+      "rsi": 44.1,
+      "mm50": 453.03,
+      "force_relative": 33.2,
+      "entree": 452.34,
+      "stop": 434.04,
+      "objectif": 488.94,
+      "industrie": "Software - Application",
+      "nom": "Roper Technologies",
+      "date_resultats": "2027-01-26"
+    }
+  ]
 }
