@@ -70,13 +70,14 @@
    "personne_id": "dirigeant:2022936",
    "source_id": "form4:0002022936-26-000018:1",
    "id_ordre": "7eb89343-3d4a-41dd-a887-6ec842e2e49d",
-   "id_stop": "adc05eba-2b1b-41c8-af3d-960fc4cc0c1a",
+   "id_stop": "1b4b3aa5-2d07-47aa-b98e-418221f95dd6",
    "date_entree": "2026-11-18",
    "date_operation": "2026-11-12",
-   "stop": 53.535125,
+   "stop": 63.29741249999999,
    "quantite": 4,
    "sortie_prevue": "2027-05-18",
-   "stop_recale": true
+   "stop_recale": true,
+   "be_fait": true
   },
   {
    "ticker": "PLTR",
