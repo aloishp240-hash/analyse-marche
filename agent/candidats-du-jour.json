@@ -1,7 +1,9 @@
 {
-  "jour": "2026-12-21",
-  "donnees_au": "2026-12-21",
-  "entrees_bloquees": [],
+  "jour": "2026-12-22",
+  "donnees_au": "2026-12-22",
+  "entrees_bloquees": [
+    "suivi des positions pas à jour (ROP suivi jusqu'au 2026-12-21 seulement)"
+  ],
   "candidats_non_proposes": [],
   "titres_ecartes": {},
   "candidats": []

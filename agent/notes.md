@@ -14,3 +14,6 @@
 
 ## 2026-12-21
 2026-12-22 : aucun candidat. Roper Technologies (ROP) gardé — pas de mauvaise nouvelle, résultats toujours le 2027-01-26.
+
+## 2026-12-22
+2026-12-22 : aucun candidat. Roper Technologies (ROP) gardé — actualités neutres à positives (dividende relevé, articles sur ses logiciels), résultats toujours le 2027-01-26.
