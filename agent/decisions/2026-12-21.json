@@ -1,0 +1,31 @@
+{
+  "jour": "2026-12-21",
+  "session_reussie": true,
+  "candidats": [],
+  "incoherences": [],
+  "refus_hors_candidats": [],
+  "fermetures": 0,
+  "cout": {
+    "tours": 6,
+    "duree_s": 12,
+    "cout_usd": 0.0922743,
+    "WebSearch": 0,
+    "WebFetch": 0,
+    "Bash": 3,
+    "Skill": 1
+  },
+  "sources": [
+    {
+      "outil": "Bash",
+      "source": "python outils/notes.py lire; python outils/candidats.py"
+    },
+    {
+      "outil": "Bash",
+      "source": "python outils/actualites.py ROP"
+    },
+    {
+      "outil": "Bash",
+      "source": "python outils/notes.py ajouter \"2026-12-22 : aucun candidat. Roper Technologies (ROP) gardé — pas de mauvaise nouvelle, résultats toujours le 2027-01-26.\""
+    }
+  ]
+}

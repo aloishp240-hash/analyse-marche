@@ -11,3 +11,6 @@
 
 ## 2026-12-18
 2026-12-18 : Roper Technologies (ROP) validé — repli sur MM50 (~453 $), force relative +33 pts/3 mois, aucune mauvaise nouvelle, PER 18, résultats le 2027-01-26. Point faible : MACD baissier, objectif analystes seulement +3,7 %. À surveiller.
+
+## 2026-12-21
+2026-12-22 : aucun candidat. Roper Technologies (ROP) gardé — pas de mauvaise nouvelle, résultats toujours le 2027-01-26.
