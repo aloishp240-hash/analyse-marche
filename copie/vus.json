@@ -1,34 +1,9 @@
 {
- "dernier_passage": "2026-12-22",
+ "dernier_passage": "2026-12-23",
  "vus": {
   "13f:0000919574-26-007862": "2026-11-16"
  },
  "achats_dirigeants": [
-  {
-   "ticker": "TEAM",
-   "date": "2026-11-23",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "OTF",
-   "date": "2026-11-23",
-   "personne_id": "dirigeant:1676100"
-  },
-  {
-   "ticker": "MTDR",
-   "date": "2026-11-23",
-   "personne_id": "dirigeant:1540655"
-  },
-  {
-   "ticker": "MKL",
-   "date": "2026-11-23",
-   "personne_id": "dirigeant:1857626"
-  },
-  {
-   "ticker": "SNEX",
-   "date": "2026-11-23",
-   "personne_id": "dirigeant:1620576"
-  },
   {
    "ticker": "TEAM",
    "date": "2026-11-24",
@@ -51,18 +26,8 @@
   },
   {
    "ticker": "COHR",
-   "date": "2026-11-23",
-   "personne_id": "dirigeant:1240386"
-  },
-  {
-   "ticker": "COHR",
    "date": "2026-11-24",
    "personne_id": "dirigeant:1240386"
-  },
-  {
-   "ticker": "ROAD",
-   "date": "2026-11-23",
-   "personne_id": "dirigeant:1707712"
   },
   {
    "ticker": "GLXY",
@@ -768,6 +733,26 @@
    "ticker": "GBDC",
    "date": "2026-12-18",
    "personne_id": "dirigeant:1522002"
+  },
+  {
+   "ticker": "TEAM",
+   "date": "2026-12-22",
+   "personne_id": "dirigeant:1666120"
+  },
+  {
+   "ticker": "GLNG",
+   "date": "2026-12-22",
+   "personne_id": "dirigeant:1709630"
+  },
+  {
+   "ticker": "GLNG",
+   "date": "2026-12-22",
+   "personne_id": "dirigeant:2117342"
+  },
+  {
+   "ticker": "TSM",
+   "date": "2026-12-21",
+   "personne_id": "dirigeant:2114031"
   }
  ],
  "indisponibles": {}
