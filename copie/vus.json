@@ -6,28 +6,8 @@
  "achats_dirigeants": [
   {
    "ticker": "TEAM",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "TEAM",
    "date": "2026-11-25",
    "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "BSM",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1638259"
-  },
-  {
-   "ticker": "BG",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1335617"
-  },
-  {
-   "ticker": "COHR",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1240386"
   },
   {
    "ticker": "GLXY",
@@ -40,24 +20,9 @@
    "personne_id": "dirigeant:2052994"
   },
   {
-   "ticker": "SANM",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1621146"
-  },
-  {
    "ticker": "PATK",
    "date": "2026-11-25",
    "personne_id": "dirigeant:1189422"
-  },
-  {
-   "ticker": "WMB",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1405444"
-  },
-  {
-   "ticker": "BETA",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:2090370"
   },
   {
    "ticker": "BETA",
@@ -68,21 +33,6 @@
    "ticker": "BETA",
    "date": "2026-11-27",
    "personne_id": "dirigeant:2090370"
-  },
-  {
-   "ticker": "LAB",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1534265"
-  },
-  {
-   "ticker": "SKYD",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1447258"
-  },
-  {
-   "ticker": "IESC",
-   "date": "2026-11-24",
-   "personne_id": "dirigeant:1408176"
   },
   {
    "ticker": "KYMR",
