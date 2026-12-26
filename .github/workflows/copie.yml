@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      # Sans identifiants enregistrés : Claude n'a aucun jeton GitHub à portée ; seule l'étape de commit en reçoit un.
+      # Sans identifiants enregistrés : Claude n'a aucun jeton GitHub à portée ; seules les étapes Git en reçoivent un.
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -43,7 +43,7 @@ jobs:
           key: copie-${{ github.run_id }}
           restore-keys: copie-
       - run: npm install -g @anthropic-ai/claude-code@2.1.296
-      # Les messages vont dans agent/a-envoyer.json : ils ne partent qu'après l'enregistrement de l'état (dernière étape).
+      # Les messages vont dans agent/a-envoyer.json : ils ne partent qu'après l'enregistrement de l'état.
       # L'état est commité même si ce passage a échoué (ordres déjà passés chez Alpaca, suspension éventuelle).
       - if: ${{ !inputs.test }}
         run: python copie_matin.py
@@ -56,29 +56,27 @@ jobs:
         run: python copie_matin.py --force --dry-run
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-      # L'étape échoue si les 3 essais de push échouent : les messages ne partent alors pas, et le passage suivant,
-      # reparti de l'état précédent, les refera.
-      - id: commit
+
+      # Conserver les alertes chiffrées dans le même commit que les événements.
+      - id: preparer
         if: ${{ !cancelled() && !inputs.test }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add copie
-          git diff --cached --quiet || {
-            git commit -m "Copie d'initiés : mise à jour $(date -u +%F)"
-            for essai in 1 2 3; do
-              git pull --rebase && git push && exit 0
-              git rebase --abort 2>/dev/null || true
-              sleep 10
-            done
-            echo "Enregistrement de l'état impossible après 3 essais" >&2
-            exit 1
-          }
-      - if: ${{ !cancelled() && !inputs.test && steps.commit.outcome == 'success' }}
-        run: python envoyer.py
+        run: python envoyer.py --preparer copie
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - id: commit
+        if: ${{ !cancelled() && !inputs.test && steps.preparer.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/enregistrer-etat.sh copie "Copie d'initiés - mise à jour"
+      - id: livraison
+        if: ${{ !cancelled() && !inputs.test && steps.commit.outcome == 'success' }}
+        run: python envoyer.py --expedier copie
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      # Même si une partie des envois a échoué, conserver le retrait des messages livrés.
+      - if: ${{ !cancelled() && !inputs.test && (steps.livraison.outcome == 'success' || steps.livraison.outcome == 'failure') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/enregistrer-etat.sh copie/telegram-attente.fernet "Copie d'initiés - alertes livrées"
