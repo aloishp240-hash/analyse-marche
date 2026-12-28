@@ -5,94 +5,9 @@
  },
  "achats_dirigeants": [
   {
-   "ticker": "TEAM",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "GLXY",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1380615"
-  },
-  {
-   "ticker": "GLXY",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:2052994"
-  },
-  {
-   "ticker": "PATK",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1189422"
-  },
-  {
-   "ticker": "BETA",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:2090370"
-  },
-  {
-   "ticker": "BETA",
-   "date": "2026-11-27",
-   "personne_id": "dirigeant:2090370"
-  },
-  {
-   "ticker": "KYMR",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1263508"
-  },
-  {
-   "ticker": "APLD",
-   "date": "2026-11-27",
-   "personne_id": "dirigeant:1900445"
-  },
-  {
-   "ticker": "TEAM",
-   "date": "2026-11-27",
-   "personne_id": "dirigeant:1666120"
-  },
-  {
-   "ticker": "OTF",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1635532"
-  },
-  {
-   "ticker": "BG",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:2074676"
-  },
-  {
-   "ticker": "COHR",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1240386"
-  },
-  {
-   "ticker": "ETN",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:2155962"
-  },
-  {
-   "ticker": "ET",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1276191"
-  },
-  {
-   "ticker": "ET",
-   "date": "2026-11-27",
-   "personne_id": "dirigeant:1276191"
-  },
-  {
    "ticker": "RELY",
    "date": "2026-11-30",
    "personne_id": "dirigeant:1392259"
-  },
-  {
-   "ticker": "LUMN",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1534787"
-  },
-  {
-   "ticker": "HOOD",
-   "date": "2026-11-25",
-   "personne_id": "dirigeant:1571355"
   },
   {
    "ticker": "USAC",
@@ -115,29 +30,14 @@
    "personne_id": "dirigeant:1666120"
   },
   {
-   "ticker": "BANC",
-   "date": "2026-11-27",
-   "personne_id": "dirigeant:1984782"
-  },
-  {
    "ticker": "BKD",
    "date": "2026-12-01",
    "personne_id": "dirigeant:1283667"
   },
   {
    "ticker": "CHRN",
-   "date": "2026-11-27",
-   "personne_id": "dirigeant:1391935"
-  },
-  {
-   "ticker": "CHRN",
    "date": "2026-11-30",
    "personne_id": "dirigeant:1391935"
-  },
-  {
-   "ticker": "YUMC",
-   "date": "2026-11-27",
-   "personne_id": "dirigeant:1614732"
   },
   {
    "ticker": "TRMD",
