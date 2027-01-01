@@ -32,3 +32,6 @@
 
 ## 2026-12-30
 2026-12-30 : aucun candidat. Roper Technologies (ROP) gardé — pas de nouvelle négative (articles sur ses segments logiciels), résultats toujours le 2027-01-26. Entrées bloquées par le code : suivi des positions en retard.
+
+## 2026-12-31
+2026-12-31 : aucun candidat. Roper Technologies (ROP) gardé — pas de nouvelle négative (articles sur ses segments logiciels), résultats toujours le 2027-01-26. Entrées bloquées par le code : cours du jour incomplets, suivi des positions en retard.
